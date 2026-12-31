@@ -1,0 +1,12 @@
+com\NexoraTech\Nexora\Entity\Warranty.class
+com\NexoraTech\Nexora\DTO\WarrantyRequest.class
+com\NexoraTech\Nexora\NexoraApplication.class
+com\NexoraTech\Nexora\Controller\SpaController.class
+com\NexoraTech\Nexora\Controller\UserController.class
+com\NexoraTech\Nexora\Repository\UserRepository.class
+com\NexoraTech\Nexora\DTO\WarrantyUpdateRequest.class
+com\NexoraTech\Nexora\Controller\WarrantyController.class
+com\NexoraTech\Nexora\Repository\WarrantyRepository.class
+com\NexoraTech\Nexora\Webconfig\SecurityConfig.class
+com\NexoraTech\Nexora\Service\WarrantyService.class
+com\NexoraTech\Nexora\Webconfig\StaticResourceConfig$1.class
